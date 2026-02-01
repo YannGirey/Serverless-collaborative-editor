@@ -1,0 +1,7 @@
+[build]
+target = "index.html"
+
+[[proxy]]
+rewrite = "/room_demo"
+backend = "ws://127.0.0.1:3536/room_demo"
+ws = true
